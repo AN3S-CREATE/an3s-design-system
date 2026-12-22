@@ -62,7 +62,9 @@ export const size = {
   "control": "44px",
   "icon-tile": "48px",
   "icon-inline": "20px",
-  "measure": "68ch"
+  "measure": "68ch",
+  "social-portrait": "1080px",
+  "social-portrait-h": "1350px"
 } as const;
 
 export const font = {

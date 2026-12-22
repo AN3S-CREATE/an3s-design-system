@@ -1,0 +1,25 @@
+# Normalise text to LF in the repository and in every checkout.
+# The web export hashes text files with CRLF normalised to LF, so a CRLF working tree
+# would otherwise make local copies disagree with dist/web/manifest.json.
+* text=auto eol=lf
+
+# Brand and README imagery is binary.
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+
+# Generated and source text that consumers read or hash: keep it LF.
+*.css text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.svg text eol=lf
+*.ts text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf

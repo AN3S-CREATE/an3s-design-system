@@ -21,4 +21,4 @@ Binary assets under `project/assets/` are **uploads** in the artifact's asset st
 - After creating, editing, moving or deleting a file, update `file-inventory.md` (and `architecture.md` / `key-decisions.md` if affected).
 - Entries come from reading the actual files; no guesses, no secrets, no large code blocks.
 - Status values: `Active`, `Deprecated`, `Dead`, `Experimental`, `Generated`.
-- To change the published system: edit files here, then publish only the changed `project/` paths to the artifact URL; send `project/design-system.json` last and only when its own keys change (title, libraries, asset records), after re-reading the live copy.
+- To change the published system, follow `docs/publishing.md`: re-read the live copy, publish only the changed `project/` paths, and send `project/design-system.json` last and only when its own keys change (title, libraries, asset records).

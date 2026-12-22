@@ -73,6 +73,8 @@
   --icon-tile: 48px;
   --icon-inline: 20px;
   --measure: 68ch;
+  --social-portrait: 1080px;
+  --social-portrait-h: 1350px;
   --font-sans: "Montserrat", "Segoe UI", system-ui, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
 }
