@@ -240,7 +240,7 @@ Publishing the artifact is a separate step: changed `project/` paths are sent to
 | --- | --- |
 | **Implemented** | 23 colour tokens; 12 type styles; spacing, radius, glow, gradient, size and motion tokens; 12 React components plus the Cover; 17 component and pattern guides; the brand book; logo, icon and imagery assets; the web export; the brand build tool; the `.index` context map |
 | **Verified now** | `node tools/check.mjs` and `node tools/export.mjs --check` both pass, and CI runs them on every push and pull request |
-| **Open follow-ups** | `node --test` suites; semver tags; a one-time `git add --renormalize .` now that `.gitattributes` is in place |
+| **Open follow-ups** | `node --test` suites; semver tags |
 | **Known limitations** | Artifact-first, with no npm package; one dark theme by design; no light-theme brand variants; icons drawn to match rather than original masters; PNG wordmark fallbacks remain; no automated test suite |
 | **Experimental** | None recorded in the repository |
 
